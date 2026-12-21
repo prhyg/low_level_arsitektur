@@ -1,6 +1,5 @@
 #include <Arduino.h>
 
-// #define USE_MICROROS
 #ifdef USE_MICROROS
 #include <micro_ros_platformio.h>
 #include <rcl/rcl.h>
