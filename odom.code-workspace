@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../odom"
+		},
+		{
+			"name": "low_level_arsitektur",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
