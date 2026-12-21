@@ -29,7 +29,6 @@ constexpr uint8_t PWM_RES = 8; // 0 - 255
 constexpr float WHEELBASE = 0.20f; // Jarak antar roda (meter)
 constexpr float MAX_SPEED = 0.50f; // Kecepatan linear maks roda (m/s)
 
-// ================= TIMER GERAK 1 DETIK =================
 constexpr unsigned long MOVE_DURATION_MS = 1000UL;
 unsigned long lastCmdTime = 0;
 bool isMoving = false;
