@@ -25,7 +25,6 @@ constexpr uint8_t IN4_PIN = 33;
 constexpr uint32_t PWM_FREQ = 5000;
 constexpr uint8_t PWM_RES = 8; // 0 - 255
 
-// ================= PARAMETER FISIK ROBOT =================
 constexpr float WHEELBASE = 0.20f; // Jarak antar roda (meter)
 constexpr float MAX_SPEED = 0.50f; // Kecepatan linear maks roda (m/s)
 
