@@ -21,7 +21,6 @@ constexpr uint8_t ENB_PIN = 32;
 constexpr uint8_t IN3_PIN = 25;
 constexpr uint8_t IN4_PIN = 33;
 
-// Konfigurasi PWM (Arduino-ESP32 v3.x)
 constexpr uint32_t PWM_FREQ = 5000;
 constexpr uint8_t PWM_RES = 8; // 0 - 255
 
