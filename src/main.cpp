@@ -1,6 +1,5 @@
 #include <Arduino.h>
 
-// Jika memakai micro-ROS, aktifkan blok #define USE_MICROROS dan hapus komentar include di bawah:
 // #define USE_MICROROS
 #ifdef USE_MICROROS
 #include <micro_ros_platformio.h>
@@ -10,7 +9,6 @@
 #include <geometry_msgs/msg/twist.h>
 #endif
 
-// ================= KONFIGURASI PIN MOTOR =================
 // Motor Kiri
 constexpr uint8_t ENA_PIN = 14;
 constexpr uint8_t IN1_PIN = 27;
